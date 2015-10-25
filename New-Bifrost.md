@@ -1,6 +1,6 @@
 由於 Bifrost 之前為雛形展示的專案，目前正在與台北市社會局的成員討論並且修改成符合目標使用者的專案，日前與社會局成員討論過後正在進行流程與視覺的重新設計。下一版本目前沒有任何釋出時程的規劃。
 
-本次修改的所有工作將會列在 [New Bifrost](https://github.com/bifrostio/bifrost/milestones/New%20Bifrost) 這個 milestone 內。
+本次修改的所有工作將會列在 [New Bifrost](https://github.com/bifrostio/bifrost/milestones/New%20Bifrost) 這個 milestone 內，所有原碼在正式釋出之前都會放在 [develop branch](https://github.com/bifrostio/bifrost/tree/develop)
 
 # 流程
 
