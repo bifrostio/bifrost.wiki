@@ -7,7 +7,7 @@
 經過上次開會討論後，在捐贈流程上不需要在地圖為主的使用介面，所以這次流程設計時改用列表式的使用介面，地圖的部分只需用再點選地址開啟 google maps 即可。
 
 ![流程草案](https://cldup.com/SPP_v8_9PJ.png)
-[流程草案](https://www.dropbox.com/s/z3b20hknwsx75vo/bifrost-2.pdf?dl=0)
+[流程草案](https://github.com/bifrostio/bifrost/blob/docs/bifrost-flow.pdf), [OmniGraffle 源檔](https://github.com/bifrostio/bifrost/raw/docs/bifrost-flow.graffle)
 
 流程草案目前正在與社會局成員討論中。
 
